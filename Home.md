@@ -35,5 +35,3 @@ Dendrobium is an automated web security and compliance CLI scanner (`v0.1.0`) bu
   - Live end-to-end baseline and full active scans verified against OWASP Juice Shop (`http://localhost:3000`) with local OWASP ZAP v2.17.0 (saved artifacts committed in `scans/`).
   - Test & quality gates passing: `ruff check`, `ruff format --check`, and `56/56` unit tests in `tests/`.
 
-### Pending / Next
-- Commit and push recent `README.md` formatting updates and local `main` commits (`f6074da`..`1ba9ef3`) to `origin/main`.
