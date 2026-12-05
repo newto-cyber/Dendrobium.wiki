@@ -1,6 +1,5 @@
 # Welcome to Dendrobium WIKI!
 
-# Dendrobium
 
 ## Project Overview
 
